@@ -1,3 +1,4 @@
+<!-- negative test: a student must not edit README.md -->
 # GDG Backend Class Wall
 
 A tiny website built by a class. Every student of the GDG on Campus Canadian International College **Backend Track (2026)** adds one C# file. The site shows a box per student; click a box to meet them, try their functions and read their code.
