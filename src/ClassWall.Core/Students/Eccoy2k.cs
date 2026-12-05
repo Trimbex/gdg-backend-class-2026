@@ -77,7 +77,7 @@ public class Eccoy2k : IStudent
 
             input.Add(buffer);
         }
-        return string.Join(",", input);
+        return string.Join(", ", input);
     }
 
     public int CountVowels(string text)
