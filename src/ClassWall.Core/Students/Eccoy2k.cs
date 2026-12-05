@@ -99,7 +99,7 @@ public class Eccoy2k : IStudent
         text = text.ToLower();
         text = Regex.Replace(text, @"[^\w\s]", "");
         string[] words = text.Split(
-            ' ',
+            (char[])null,
             StringSplitOptions.RemoveEmptyEntries
         );
 
