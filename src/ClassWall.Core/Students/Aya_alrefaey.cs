@@ -13,8 +13,7 @@
 //  Classes whose name starts with "_" are ignored by the wall and by the tests: that is why
 //  this template does not appear on the wall.
 // ============================================================================
-using System.Diagnostics.Metrics;
-using System.Linq;
+
 
 namespace ClassWall.Core.Students;
 
