@@ -1,4 +1,4 @@
-// My class wall file: Omar Emad Eldin Said (@Omar-Emad-Said)
+// Omar Emad Eldin Said - my file on the class wall
 namespace ClassWall.Core.Students;
 
 public class Omar_Emad_Said : IStudent
@@ -6,17 +6,17 @@ public class Omar_Emad_Said : IStudent
     // ---- Profile (lab) ------------------------------------------------------
     public string Name => "Omar Emad Eldin Said";
     public string GitHubUsername => "Omar-Emad-Said";
-    public string Bio => "Backend beginner learning C# and .NET at GDG on Campus CIC.";
+    public string Bio => "Beginner in C# and .NET, learning backend at GDG on Campus CIC.";
 
     // ---- Session 2: strings, if / else --------------------------------------
     public string Greet(string visitorName)
     {
         if (string.IsNullOrWhiteSpace(visitorName))
         {
-            return "Hello, stranger! Welcome to my page.";
+            return "Hi there! Welcome to my page.";
         }
 
-        return $"Hello {visitorName}! Welcome to my page.";
+        return $"Hi {visitorName}, welcome to my page!";
     }
 
     public string GradeFor(int score)
